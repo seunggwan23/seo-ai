@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ko">
+  <head><meta charset="utf-8"><title>Connector Login</title></head>
+  <body>
+    <h1>Blog Connector Login</h1>
+    <label>아이디 <input id="username"></label>
+    <label>비밀번호 <input id="password" type="password"></label>
+    <button id="login-submit" type="button">로그인</button>
+    <p id="login-success" hidden>로그인 완료</p>
+    <script>
+      document.querySelector("#login-submit").addEventListener("click", () => {
+        document.querySelector("#login-success").hidden = false;
+      });
+    </script>
+  </body>
+</html>

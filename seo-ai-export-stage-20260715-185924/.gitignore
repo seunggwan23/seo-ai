@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local runtime and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Codex/local workspace metadata
+.agents/
+.codex/
+work/
+
+# Generated outputs and databases
+outputs/blog_analysis_engine/result/
+*.db
+*.sqlite
+*.sqlite3
+
+# Downloaded campaign images / local captures
+outputs/blog_analysis_engine/result/**/images/
+
+# Logs
+*.log
+logs/
+
+# Node / Playwright
+node_modules/
+package-lock.json
+playwright-report/
+test-results/
+
+# Archives
+*.zip
+*.7z
+*.tar
+*.tar.gz

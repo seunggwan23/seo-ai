@@ -1,0 +1,29 @@
+{
+  "browser": {
+    "headless": true,
+    "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "login": {
+    "url": "http://127.0.0.1:8765/login.html",
+    "username_selector": "#username",
+    "password_selector": "#password",
+    "submit_selector": "#login-submit",
+    "success_selector": "#login-success"
+  },
+  "campaigns": {
+    "url": "http://127.0.0.1:8765/campaigns-e2e.html",
+    "item_selector": ".campaign-card",
+    "link_selector": ".campaign-link",
+    "id_attribute": "data-campaign-id"
+  },
+  "detail": {
+    "id_selector": "meta[name='campaign-id']",
+    "id_attribute": "content",
+    "title_selector": "h1.product-name",
+    "description_selector": ".product-description",
+    "category_selector": ".category",
+    "keyword_selector": ".keyword",
+    "image_selector": ".product-images img",
+    "link_selector": "a.product-link"
+  }
+}

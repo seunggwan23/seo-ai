@@ -1,0 +1,36 @@
+{
+  "browser": {
+    "headless": false,
+    "keep_open_on_finish": false,
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    }
+  },
+  "login": {
+    "url": "https://nid.naver.com/nidlogin.login",
+    "id_selectors": ["#id", "input[name='id']"],
+    "password_selectors": ["#pw", "input[name='pw']"],
+    "submit_selectors": ["#log\\.login", "button[type='submit']"],
+    "success_selectors": ["a[href*='nid.naver.com/user2/help/myInfo']"],
+    "post_login_url_contains": "naver.com",
+    "manual_timeout_ms": 180000,
+    "settle_ms": 5000
+  },
+  "editor": {
+    "write_url": "https://blog.naver.com/GoBlogWrite.naver",
+    "ready_selectors": [".se-title-text", "[contenteditable='true']", "textarea"],
+    "title_selectors": [".se-title-text", "textarea[placeholder*='제목']", "input[placeholder*='제목']"],
+    "content_selectors": [".se-component-content [contenteditable='true']", "[contenteditable='true']", "textarea"],
+    "image_input_selectors": ["input[type='file']"],
+    "image_upload_wait_ms": 5000,
+    "draft_button_selectors": ["button:has-text('임시저장')", "a:has-text('임시저장')"],
+    "draft_confirm_selectors": ["button:has-text('확인')", "button:has-text('저장')"],
+    "saved_selectors": ["text=임시저장되었습니다", "text=저장되었습니다"],
+    "draft_url_selectors": ["a[href*='blog.naver.com']"],
+    "require_saved_confirmation": true,
+    "ready_timeout_ms": 60000,
+    "save_timeout_ms": 60000,
+    "save_wait_ms": 5000
+  }
+}

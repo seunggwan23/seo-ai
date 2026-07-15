@@ -1,0 +1,12 @@
+{
+  "views": [
+    {"post_id": "post-001", "views": 1800},
+    {"post_id": "post-002", "views": 2400},
+    {"post_id": "post-003", "views": 320},
+    {"post_id": "post-004", "views": 980},
+    {"post_id": "post-005", "views": 1600},
+    {"post_id": "post-006", "views": 250},
+    {"post_id": "post-007", "views": 1100},
+    {"post_id": "post-008", "views": 420}
+  ]
+}

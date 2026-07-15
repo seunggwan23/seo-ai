@@ -1,0 +1,31 @@
+{
+  "posts": [
+    {
+      "post_id": "post-001",
+      "pipeline_run_id": "",
+      "title": "홈트 밴드 실사용 후기와 초보 운동 루틴",
+      "views": 1840,
+      "likes": 42,
+      "comments": 11,
+      "published_at": "2026-06-01"
+    },
+    {
+      "post_id": "post-002",
+      "pipeline_run_id": "",
+      "title": "손목 보호대 비교 리뷰 장점과 단점",
+      "views": 970,
+      "likes": 18,
+      "comments": 4,
+      "published_at": "2026-06-03"
+    },
+    {
+      "post_id": "post-003",
+      "pipeline_run_id": "",
+      "title": "운동 매트 구매 전 확인할 점",
+      "views": 420,
+      "likes": 6,
+      "comments": 1,
+      "published_at": "2026-06-07"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schedule": {
+    "type": "daily",
+    "time": "09:00"
+  },
+  "connector_config": "sample_data/connector_config.json",
+  "rules": "result/blog_rules.json",
+  "db": "result/blog_analysis.db",
+  "output_dir": "result/scheduler",
+  "analyze_images": true,
+  "max_retries": 3
+}

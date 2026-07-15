@@ -1,0 +1,14 @@
+{
+  "name": "sports-blog-automation-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sports product blog automation pipeline with Streamlit, SQLite, Playwright, and OpenAI Vision.",
+  "type": "module",
+  "scripts": {
+    "check:collector": "node --check blog_connector_collector.mjs",
+    "check:naver": "node --check naver_draft_uploader.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.61.1"
+  }
+}
